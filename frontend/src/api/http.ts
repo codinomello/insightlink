@@ -4,7 +4,7 @@
  */
 
 const TOKEN_KEY = 'insightlink_token';
-const BASE = '/api';
+const BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 
 export class ApiError extends Error {
   /** `status` 0 = sem resposta do servidor (rede, backend fora do ar). */
